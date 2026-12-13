@@ -1,6 +1,5 @@
 # UC-MKT-001 — Social Media push (for sales etc)
-
-@BABOK Related: (standalone import — no BR ancestor) — imported from Mantis #0000047
+@BABOK Related: UC-MKT-001, BR-MKT-001
 Status: Imported (new / open) — needs review
 Module: ksf_Marketing
 Imported as: Use Case (Mantis type: IDEA)
@@ -19,8 +18,6 @@ Push a post on various SM
 
 Should this be a CRM module? Or maybe even mautik?
 
-
-
 Does WooCommerce/Wordpress have a way to do this?
 
 ## Relationships
@@ -30,6 +27,10 @@ Does WooCommerce/Wordpress have a way to do this?
 **Children:** _none_
 
 **Related:** _none_
+
+**Requirements covered:** BR-MKT-001
+
+**Tests:** UAT-MKT-001
 
 ## Source & traceability
 
